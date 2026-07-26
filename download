@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+merged.csv
+merged_stack.csv
+merged_join.csv
+merge_report.txt
+report_stack.txt
+report_join.txt
+*.egg-info/
